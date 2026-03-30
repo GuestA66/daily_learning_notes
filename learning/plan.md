@@ -11,5 +11,6 @@
 
 ## 次要学习计划
 1. [] 体验Manus
-2. [] 学习基于ReAct简单Agent ,用于理解Agent的基本原理，代码链接https://github.com/GuestA66/VideoCode
+2. [] 学习基于ReAct简单Agent ,用于理解Agent的基本原理，代码链接<https://github.com/GuestA66/VideoCode>
 3. [] 学习基于LangChain，搭建一个相对复杂Agent
+
